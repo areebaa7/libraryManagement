@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Books</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('add.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            text-align: center;
+        }
+        .navbar, .footer {
+            background-color:rgb(92, 52, 0); /* Updated to match the second file */
+            padding: 10px;
+        }
+        .navbar {
+            display: flex;
+            justify-content: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+        }
+        .navbar a {
+            color: black; /* Updated to match the second file */
+            padding: 14px 20px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        .navbar a:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+        }
+        .footer {
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.7); /* Kept as per the original style */
+        }
+        .content {
+            margin-top: 60px;
+            padding: 20px;
+        }
+        .book {
+            display: inline-block;
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+            margin: 10px;
+            padding: 20px;
+            width: 200px;
+        }
+        .book img {
+            width: 200px; 
+            height: 300px; 
+            object-fit: cover; 
+            border-radius: 10px; 
+        }
+        .book h3 {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="#">Pricing</a>
+        <a href="#">About</a>
+        <a href="#">Contact Us</a>
+    </div>
+
+    <div class="content">
+        <h1>Books Collection</h1>
+
+        <div id="fiction">
+            <h2>Fiction</h2>
+            <div class="book">
+                <img src="images.jfif" alt="The Great Gatsby">
+                <h3>The Great Gatsby</h3>
+                <p>by F. Scott Fitzgerald</p>
+            </div>
+            <div class="book">
+                <img src="mockingbird.jpg" alt="To Kill a Mockingbird">
+                <h3>To Kill a Mockingbird</h3>
+                <p>by Harper Lee</p>
+            </div>
+        </div>
+
+        <div id="literature">
+            <h2>Literature</h2>
+            <div class="book">
+                <img src="sun.jfif" alt="The Sun Also Rises">
+                <h3>The Sun Also Rises</h3>
+                <p>by Ernest Hemingway</p>
+            </div>
+            <div class="book">
+                <img src="pride.webp" alt="Pride and Prejudice">
+                <h3>Pride and Prejudice</h3>
+                <p>by Jane Austen</p>
+            </div>
+        </div>
+
+        <div id="science">
+            <h2>Science</h2>
+            <div class="book">
+                <img src="gene.jpg" alt="The Selfish Gene">
+                <h3>The Selfish Gene</h3>
+                <p>by Richard Dawkins</p>
+            </div>
+            <div class="book">
+                <img src="cosmos.jpg" alt="Cosmos">
+                <h3>Cosmos</h3>
+                <p>Carl Sagan</p>
+            </div>
+        </div>
+
+        <div id="history">
+            <h2>History</h2>
+            <div class="book">
+                <img src="suntzu.jfif" alt="The Art of War">
+                <h3>The Art of War</h3>
+                <p>Sun Tzu</p>
+            </div>
+            <div class="book">
+                <img src="guns.jfif" alt="Guns, Germs, and Steel">
+                <h3>Guns, Germs, and Steel</h3>
+                <p>Jared Diamond</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2024 Library. All rights reserved.</p>
+    </div>
+</body>
+</html>
